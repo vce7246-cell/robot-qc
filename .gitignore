@@ -1,0 +1,31 @@
+# Python 虚拟环境、本地配置与缓存
+.venv/
+venv/
+env/
+.env*
+!/.env.example
+.vercel/
+.cache/
+.npmrc
+*.pem
+*.key
+*.log
+*.tmp
+*.bak
+*.swp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 原始数据、推理缓存、人工标注和本地导出。公开快照只取 web/public/assets。
+/data/raw/
+/data/processed/*
+!/data/processed/.gitkeep
+
+# 任意目录下的视频文件
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vercel/
+.env*
+.npmrc
+*.log
+*.tmp
+
+# 独立部署也只收录 50 个限码率预览。
+*.[mM][pP]4
+!public/assets/videos/ep_0[0-4][0-9].mp4
